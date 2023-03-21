@@ -29,10 +29,37 @@
       * So that I can easily log out to keep my information secure.
 
 ### Posts
+
 - View Posts
-  - As a logged in user, I want to be able to see all posts:
+  - As a logged in user, I want to be able to see all posts.
     - I would like to be directed to this page after successful login and signup.
     - All posts should be displayed in the center column.
 
+- Create Posts
+  - As a logged in user, I want to be able to create a post.
+    - I want to be able to  write and submit a new Post.
 
-### 
+- Update Posts
+  - As a logged in user, I want to be able to edit my previous posts.
+    - With a click of a button on the post, I can edit my post.
+
+- Delete Posts
+  - As a logged in user, I want to be able to delete my previous posts.
+    - With a click of a button on the post, I can delete my post.
+
+### Comments
+- View Comments
+  - As a logged in user, I want to be able to see all comments on all posts.
+
+- Create Comments
+  - As a logged in user, I want to be able to leave comments.
+    - I want to leave comments on my own posts as well as others' posts.
+
+- Editing Comments
+  - As a logged in user, I want to be able to edit my previous comments.
+
+- Delete Comments
+  - As a logged in user, I want to be able to delete my previous comments.
+
+
+
