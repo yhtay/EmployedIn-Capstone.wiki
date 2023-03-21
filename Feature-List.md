@@ -15,13 +15,13 @@
   - Logged in user can edit their own post.
   - Logged in user can delete their own post.
 
-# Future Features
-
 ### 4. Comments
   - Logged in user can view comments of all posts.
   - Logged in user can create a post on all comments.
   - Logged in user can edit their own post.
   - Logged in user can delete their own post.
+
+# Future Features
 
 ### 5. Skills
   - Logged in user can view all skills.
