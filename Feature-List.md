@@ -21,12 +21,13 @@
   - Logged in user can edit their own post.
   - Logged in user can delete their own post.
 
-# Future Features
-
 ### 5. Skills
   - Logged in user can view all skills.
   - Logged in user can add/update skills.
   - Logged in user can remove/delete skills.
 
-### . Endorsements
+### 6. Endorsements
   - Logged in user can endorse skills of other users.
+
+# Bonus Features
+
