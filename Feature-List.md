@@ -29,5 +29,17 @@
 ### 6. Endorsements
   - Logged in user can endorse skills of other users.
 
+### 7. Experiences
+  - Logged in user can view all users' experiences.
+  - Logged in user can create experiences.
+  - Logged in user can add/update their experiences.
+  - Logged in user can remove/delete their experiences.
+
+### 8. Direct Messages
+  - Logged in user can send and receive direct messages with another user.
+
 # Bonus Features
+  - AWS
+  - Search
+  - Socket.IO
 
