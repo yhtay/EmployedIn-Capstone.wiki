@@ -1,1 +1,1 @@
-Welcome to the EmployedIn-Capstone wiki!
+Welcome to the EmployedIn wiki!
