@@ -46,6 +46,7 @@
 - Delete Posts
   - As a logged in user, I want to be able to delete my previous posts.
     - With a click of a button on the post, I can delete my post.
+    - When a post is deleted, all the comments associated with the post will be deleted
 
 ### Comments
 - View Comments
