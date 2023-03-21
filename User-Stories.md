@@ -29,9 +29,10 @@
       * So that I can easily log out to keep my information secure.
 
 ### Posts
-- As a logged in user, I want to be able to see all posts:
-  - I would like to be directed to this page after successful login and signup.
-  - All posts should be displayed in the center column.
+- View Posts
+  - As a logged in user, I want to be able to see all posts:
+    - I would like to be directed to this page after successful login and signup.
+    - All posts should be displayed in the center column.
 
 
 ### 
