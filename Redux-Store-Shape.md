@@ -1,3 +1,4 @@
+```js
 store = {
     session: {},
     posts: {
@@ -17,3 +18,6 @@ store = {
         }
     }
 }
+
+```
+
